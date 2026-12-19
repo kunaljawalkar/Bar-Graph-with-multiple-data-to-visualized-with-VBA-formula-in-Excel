@@ -1,0 +1,3 @@
+*.bas linguist-detectable=true
+*.cls linguist-detectable=true
+*.frm linguist-detectable=true
